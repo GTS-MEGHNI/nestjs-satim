@@ -31,7 +31,7 @@ importers:
         version: 1.16.18
       '@types/node':
         specifier: ^22.20.1
-        version: 22.20.5
+        version: 22.20.7
       '@vitest/coverage-v8':
         specifier: ^4.1.10
         version: 4.1.11(vitest@4.1.11)
@@ -61,10 +61,10 @@ importers:
         version: 5.9.3
       unplugin-swc:
         specifier: ^2.0.0
-        version: 2.0.0(@swc/core@1.16.18)(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.5))
+        version: 2.0.0(@swc/core@1.16.18)(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.7))
       vitest:
         specifier: ^4.1.10
-        version: 4.1.11(@types/node@22.20.5)(@vitest/coverage-v8@4.1.11)
+        version: 4.1.11(@types/node@22.20.7)(@vitest/coverage-v8@4.1.11)
 
 packages:
 
@@ -551,8 +551,8 @@ packages:
   '@types/luxon@3.7.4':
     resolution: {integrity: sha512-V536ZAd6ZJztrrBlLcDFaaZrXNAL2E5uGmssWf/dpSiLkmkLScXUYhUBnWPmtW+cIqnNHzf6//TCMpIc9SCRRQ==}
 
-  '@types/node@22.20.5':
-    resolution: {integrity: sha512-U2+DNr+wSjpsTS/wZGYHq7GcwfuSmKiKvoPvK22zwTlRhU91yOniN4qRR5KhIjvif7ysw/dz/hKmfDH0Ris4aA==}
+  '@types/node@22.20.7':
+    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
 
   '@vitest/coverage-v8@4.1.11':
     resolution: {integrity: sha512-8MVGEFnJIcdGjcbfKmeq8z0pZHH0JlVtoVZH9Q/qwUp6wyFnEJUBMrw9DCaj+ra3vShGmhavjalMIhPNxZAUcw==}
@@ -1780,7 +1780,7 @@ snapshots:
 
   '@types/luxon@3.7.4': {}
 
-  '@types/node@22.20.5':
+  '@types/node@22.20.7':
     dependencies:
       undici-types: 6.21.0
 
@@ -1796,7 +1796,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.11(@types/node@22.20.5)(@vitest/coverage-v8@4.1.11)
+      vitest: 4.1.11(@types/node@22.20.7)(@vitest/coverage-v8@4.1.11)
 
   '@vitest/expect@4.1.11':
     dependencies:
@@ -1807,13 +1807,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.11(vite@8.3.4(@types/node@22.20.5))':
+  '@vitest/mocker@4.1.11(vite@8.3.4(@types/node@22.20.7))':
     dependencies:
       '@vitest/spy': 4.1.11
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.3.4(@types/node@22.20.5)
+      vite: 8.3.4(@types/node@22.20.7)
 
   '@vitest/pretty-format@4.1.11':
     dependencies:
@@ -2443,12 +2443,12 @@ snapshots:
 
   unicode-emoji-modifier-base@1.0.0: {}
 
-  unplugin-swc@2.0.0(@swc/core@1.16.18)(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.5)):
+  unplugin-swc@2.0.0(@swc/core@1.16.18)(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.7)):
     dependencies:
       '@rollup/pluginutils': 5.4.0
       '@swc/core': 1.16.18
       load-tsconfig: 0.2.5
-      unplugin: 3.4.0(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.5))
+      unplugin: 3.4.0(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.7))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -2461,20 +2461,20 @@ snapshots:
       - vite
       - webpack
 
-  unplugin@3.4.0(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.5)):
+  unplugin@3.4.0(rolldown@1.2.13)(vite@8.3.4(@types/node@22.20.7)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       rolldown: 1.2.13
-      vite: 8.3.4(@types/node@22.20.5)
+      vite: 8.3.4(@types/node@22.20.7)
 
   util-deprecate@1.0.2: {}
 
   validate-npm-package-name@5.0.1: {}
 
-  vite@8.3.4(@types/node@22.20.5):
+  vite@8.3.4(@types/node@22.20.7):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2482,13 +2482,13 @@ snapshots:
       rolldown: 1.2.13
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 22.20.5
+      '@types/node': 22.20.7
       fsevents: 2.3.3
 
-  vitest@4.1.11(@types/node@22.20.5)(@vitest/coverage-v8@4.1.11):
+  vitest@4.1.11(@types/node@22.20.7)(@vitest/coverage-v8@4.1.11):
     dependencies:
       '@vitest/expect': 4.1.11
-      '@vitest/mocker': 4.1.11(vite@8.3.4(@types/node@22.20.5))
+      '@vitest/mocker': 4.1.11(vite@8.3.4(@types/node@22.20.7))
       '@vitest/pretty-format': 4.1.11
       '@vitest/runner': 4.1.11
       '@vitest/snapshot': 4.1.11
@@ -2505,10 +2505,10 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 8.3.4(@types/node@22.20.5)
+      vite: 8.3.4(@types/node@22.20.7)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 22.20.5
+      '@types/node': 22.20.7
       '@vitest/coverage-v8': 4.1.11(vitest@4.1.11)
     transitivePeerDependencies:
       - '@vitejs/devtools'
